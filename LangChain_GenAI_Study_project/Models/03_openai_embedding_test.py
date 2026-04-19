@@ -22,7 +22,7 @@ docs = [
     "Asha Bhosle continued her legendary singing career in the 1990s with many memorable songs."
 ]
 
-singer_vector = embed_obj.embed_documents("Mithilesh")
+singer_vector = embed_obj.embed_documents(docs)
 print(singer_vector)
 
 
